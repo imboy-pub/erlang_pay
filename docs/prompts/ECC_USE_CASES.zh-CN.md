@@ -49,7 +49,7 @@
 4. 不支持的能力必须返回稳定的 unsupported 错误；不能为统一 API 而伪造网关功能。
 5. 金额以最小货币单位整数传递；主单位使用十进制字符串，按 ISO 4217 exponent 换算，不使用浮点，也不能假定所有币种都是两位小数。
 6. 网关原始状态映射到 epay_state 的 canonical 状态；未知状态必须保留 unknown，不能乐观映射为 success。
-7. 错误结构、字段命名、网关私有字段和原始响应保留策略必须兼容现有调用方。
+7. 错误结构、字段命名、网关私有字段和原始响应保留策略必须兼容现有调用方。\n8. README 的安装 tag/状态版本必须与 src/erlang_pay.app.src、CHANGELOG 和实际发布 tag 交叉核对；当前 main 曾出现 app.src/CHANGELOG 为 0.3.2、README 安装示例为 0.3.1、README 状态为 0.3.0 的文档漂移，不能据 README 单独判定当前版本。
 
 **A · 新增功能 · product-capability + contract-first + tdd-workflow + test-collaboration**
 
